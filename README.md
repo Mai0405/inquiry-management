@@ -56,6 +56,12 @@ mvn -q compile exec:java
 mvn test
 ```
 
+## ドキュメント
+
+- [要件定義書](docs/requirements.md)：背景、目的、機能要件、業務ルール
+- [設計メモ](docs/design.md)：テーブル設計と工夫点
+- [テストケース表](docs/test-cases.md)：自動テストと手動確認の観点
+
 ## データベース設計
 
 詳細は [docs/design.md](docs/design.md) を参照してください。
